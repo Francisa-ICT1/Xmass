@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>G11-Numbers Christmas Party — December 20, 2025</title>
+  <title>G11-B Christmas Party — December 20, 2025</title>
   <style>
     /* ----- Variables & Reset ----- */
     :root{
@@ -212,3 +212,103 @@
         </div>
       </div>
       <nav aria-label="poster navigation">
+        <a href="#details">Details</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#rsvp">RSVP</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+        <figure>
+          <!-- Cute cat image (unsplash) -->
+          <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=1200&q=80&auto=format&fit=crop"
+               alt="Cute fluffy cat wearing a tiny Santa hat, looking at camera" />
+          <figcaption>Special guest: Santa Paws 😺</figcaption>
+        </figure>
+        <div class="main-info">
+          <span class="tag">Open to all G11-B students & advisers</span>
+          <h2 id="hero-heading" style="margin:10px 0 6px; font-size:18px">You're invited — come jingle with us!</h2>
+          <section id="details" aria-labelledby="details-heading" class="ornament">
+            <h3 id="details-heading" style="margin:0 0 8px; font-size:15px">Party Details</h3>
+            <div class="grid" role="list">
+              <div class="info" role="listitem">
+                <h4>Date & Time</h4>
+                <p><strong>Saturday, December 20, 2025</strong><br/>4:00 PM — 9:00 PM</p>
+              </div>
+              <div class="info" role="listitem">
+                <h4>Venue</h4>
+                <p>Ramos Building, Room 101 — Unida Christian Colleges, Mambog, Cavite</p>
+              </div>
+              <div class="info" role="listitem">
+                <h4>Theme</h4>
+                <p>"Cozy & Cute" — casual festive wear; red, green, gold encouraged</p>
+              </div>
+              <div class="info" role="listitem">
+                <h4>Gift Exchange</h4>
+                <p>Secret Santa — suggested ₱150–₱250. Label 'male/female/any'.</p>
+              </div>
+              <div class="info" role="listitem">
+                <h4>What to Bring</h4>
+                <p>Reusable plate/utensils, student ID, a small packed snack to share (optional)</p>
+              </div>
+              <div class="info" role="listitem">
+                <h4>Food</h4>
+                <p>Potluck-style + organized snacks — class officers will coordinate dishes.</p>
+              </div>
+            </div>
+          </section>
+          <section aria-labelledby="activities-heading" style="margin-top:12px;">
+            <h3 id="activities-heading" style="margin:0 0 8px; font-size:15px">Activities</h3>
+            <ul style="margin:0; padding-left:18px; color:var(--muted); font-size:14px">
+              <li>Opening Prayer & Welcome</li>
+              <li>Group Games (prizes!)</li>
+              <li>Talent Showcase — sign up with officers</li>
+              <li>Secret Santa Reveal + Photo Booth with Santa Paws</li>
+              <li>Yearbook signing & farewell</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+    </main>
+    <aside>
+      <section class="schedule" id="schedule" aria-labelledby="schedule-heading">
+        <h3 id="schedule-heading">Event Schedule</h3>
+        <div class="slot"><strong>4:00 PM</strong> — Arrival & Registration</div>
+        <div class="slot"><strong>4:30 PM</strong> — Program & Performances</div>
+        <div class="slot"><strong>6:00 PM</strong> — Dinner / Potluck Serve</div>
+        <div class="slot"><strong>7:15 PM</strong> — Games & Secret Santa</div>
+        <div class="slot"><strong>8:30 PM</strong> — Photo Booth & Closing</div>
+      </section>
+      <section class="contact" aria-labelledby="rsvp-heading">
+        <h3 id="rsvp-heading">RSVP & Contact</h3>
+        <p style="margin:0 0 8px; color:var(--muted); font-size:14px">
+          Please RSVP by <strong>Dec 10, 2025</strong> so we can plan food and seats.
+        </p>
+        <div class="rsvp">
+          <a id="rsvp" class="btn primary" href="mailto:g11b.rsvp@schoolmail.edu?subject=G11-B%20RSVP%20(Dec%2020%2C%202025)">
+            ✉️ RSVP by Email
+          </a>
+          <a class="btn ghost" href="tel:+639171234567">📞 Contact Adviser: Ms. Sharmaine Gonzales · +63 917 123 4567</a>
+          <small class="note">Map: <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--muted); text-decoration:underline">Open campus map</a></small>
+        </div>
+      </section>
+      <section aria-labelledby="safety-heading">
+        <h3 id="safety-heading">Health & Notes</h3>
+        <p style="margin:0; color:var(--muted); font-size:13px">
+          Follow school health protocols. If unwell, please stay home — we’ll miss you! Vegetarian options available.
+        </p>
+      </section>
+    </aside>
+    <footer>
+      <div>
+        <small>Hosted by G11-B Class Officers · Unida Christian Colleges</small><br/>
+        <small>December 20, 2025 · Ramos Building, Room 101</small>
+      </div>
+      <div style="text-align:right">
+        <small class="note">Questions? <a href="mailto:g11b.rsvp@schoolmail.edu" style="color:var(--muted); text-decoration:underline">Email us</a></small>
+      </div>
+    </footer>
+  </article>
+</body>
+</html>
+

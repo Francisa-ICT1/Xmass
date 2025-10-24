@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>G11-B Christmas Party — December 20, 2025</title>
   <style>
-    /* ----- Variables & Reset ----- */
     :root{
       --bg:#0b1020;
       --card:#0f1724;
@@ -32,7 +31,6 @@
       padding:28px;
       -webkit-font-smoothing:antialiased;
     }
-    /* ----- Card ----- */
     .poster{
       width:100%;
       max-width:var(--max-w);
@@ -47,7 +45,6 @@
     @media (max-width:900px){
       .poster{grid-template-columns:1fr; padding-bottom:12px}
     }
-    /* ----- Header + Nav ----- */
     header{
       grid-column:1 / -1;
       display:flex;
@@ -77,7 +74,6 @@
     p.lead{margin:0; color:var(--muted); font-size:13px}
     nav{margin-left:auto; display:flex; gap:12px; align-items:center}
     nav a{color:var(--muted); text-decoration:none; font-size:13px}
-    /* ----- Left: Main content ----- */
     main{
       padding:22px;
       display:flex;
@@ -133,7 +129,6 @@
     }
     .info h4{margin:0 0 6px; font-size:13px}
     .info p{margin:0; color:var(--muted); font-size:13px}
-    /* ----- Right: Aside / sidebar ----- */
     aside{
       padding:18px;
       border-radius:10px;
@@ -187,7 +182,6 @@
       border-top:1px dashed rgba(255,255,255,0.02);
     }
     small.note{color:var(--muted); font-size:12px}
-    /* subtle ornament (pure CSS) */
     .ornament{
       position:relative;
     }
@@ -207,7 +201,7 @@
       <div class="brand" role="img" aria-label="G11-B badge">
         <div class="logo">G11</div>
         <div>
-          <h1 id="title">G11-B Holiday Jolly Fest — 2025</h1>
+          <h1 id="title">G11-Numbers Holiday Jolly Fest — 2025</h1>
           <p class="lead">A night of laughter, food, games and a very special guest: a cute cat! 🐾</p>
         </div>
       </div>
@@ -220,13 +214,12 @@
     <main>
       <section class="hero" aria-labelledby="hero-heading">
         <figure>
-          <!-- Cute cat image (unsplash) -->
           <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=1200&q=80&auto=format&fit=crop"
                alt="Cute fluffy cat wearing a tiny Santa hat, looking at camera" />
           <figcaption>Special guest: Santa Paws 😺</figcaption>
         </figure>
         <div class="main-info">
-          <span class="tag">Open to all G11-B students & advisers</span>
+          <span class="tag">Open to all G11-Numbers students & advisers</span>
           <h2 id="hero-heading" style="margin:10px 0 6px; font-size:18px">You're invited — come jingle with us!</h2>
           <section id="details" aria-labelledby="details-heading" class="ornament">
             <h3 id="details-heading" style="margin:0 0 8px; font-size:15px">Party Details</h3>
@@ -288,7 +281,7 @@
           <a id="rsvp" class="btn primary" href="mailto:g11b.rsvp@schoolmail.edu?subject=G11-B%20RSVP%20(Dec%2020%2C%202025)">
             ✉️ RSVP by Email
           </a>
-          <a class="btn ghost" href="tel:+639171234567">📞 Contact Adviser: Ms. Sharmaine Gonzales · +63 917 123 4567</a>
+          <a class="btn ghost" href="tel:+639171234567">📞 Contact Adviser: Ms. Joyce · +63 917 123 4567</a>
           <small class="note">Map: <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--muted); text-decoration:underline">Open campus map</a></small>
         </div>
       </section>
@@ -301,8 +294,8 @@
     </aside>
     <footer>
       <div>
-        <small>Hosted by G11-B Class Officers · Unida Christian Colleges</small><br/>
-        <small>December 20, 2025 · Ramos Building, Room 101</small>
+        <small>Hosted by G11-Numbers Class Officers · Unida Christian Colleges</small><br/>
+        <small>December 20, 2025 · Ramos Building, Room 403</small>
       </div>
       <div style="text-align:right">
         <small class="note">Questions? <a href="mailto:g11b.rsvp@schoolmail.edu" style="color:var(--muted); text-decoration:underline">Email us</a></small>
